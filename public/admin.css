@@ -1,0 +1,124 @@
+.stat-grid{
+    list-style: none;
+    margin: 0 0 24px;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 12px;
+}
+
+.stat-grid li{
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-num{
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: var(--navy);
+    line-height: 1.1;
+}
+
+.stat-label{
+    color: var(--muted);
+    font-size: .9rem;
+}
+
+.admin-links{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 28px;
+}
+
+
+.filter-bar{
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+    max-width: 640px;
+}
+
+.filter-bar .form-control{
+    flex: 1 1 220px;
+    width: auto;
+}
+
+.filter-bar .form-select{
+    width: auto;
+}
+
+
+.tabel-wrap{
+    overflow-x: auto;
+}
+
+.tabel{
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+    border: 1px solid var(--line);
+    overflow: hidden;
+}
+
+.tabel th, .tabel td{
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+}
+
+.tabel th{
+    background: var(--navy);
+    font-size: .85rem;
+    color: var(--white);
+    text-transform: uppercase;
+    letter-spacing: .04em;
+}
+
+.tabel tr:last-child td{
+    border-bottom: 0;
+}
+
+.tabel form{
+    margin: 0;
+}
+
+.ban-form{
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.ban-form .form-control{
+    min-width: 170px;
+    padding: 6px 10px;
+}
+
+
+.badge{
+    display: inline-block;
+    padding: 1px 10px;
+    font-size: .78rem;
+    font-weight: 600;
+}
+
+.badge-ban{
+    background: var(--danger-soft);
+    border: 1px solid var(--danger);
+    border-radius: 4px;
+    color: var(--danger-dark);
+}
+
+.badge-ok{
+    background: var(--mint-soft);
+    border: 1px solid var(--mint);
+    border-radius: 4px;
+    color: var(--navy);
+}

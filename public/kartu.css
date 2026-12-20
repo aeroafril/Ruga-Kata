@@ -1,0 +1,160 @@
+.masonry{
+    column-count: 4;
+    column-gap: 16px;
+}
+
+@media(max-width: 1200px){
+    .masonry{
+        column-count: 3;
+    }
+}
+
+@media(max-width: 860px){
+    .masonry{
+        column-count: 2;
+    }
+}
+
+@media(max-width: 420px){
+    .masonry{
+        column-count: 1;
+    }
+}
+
+.card{
+    break-inside: avoid;
+    margin: 0 0 16px;
+    background: var(--navy);
+    border-radius: 8px;
+    color: var(--white);
+    overflow: hidden;
+    transition: border-radius 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover{
+    border-radius: 16px;
+    box-shadow: 0 0 0 3px var(--mint);
+}
+
+.card-link{
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+.card img{
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    background: var(--navy);
+}
+
+.card img.icon{
+    width: 1.15em;
+    height: 1.15em;
+    border-radius: 0;
+    background: none;
+}
+
+.card-text{
+    padding: 16px 16px 0;
+    background: var(--mint-soft);
+    color: var(--navy);
+}
+
+.card-puisi .card-text{
+    background: var(--white);
+}
+
+.card-kind{
+    display: inline-block;
+    font-size: .72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    color: var(--navy);
+}
+
+.card-excerpt{
+    margin: 6px 0 0;
+    white-space: pre-line;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: .95rem;
+    color: var(--navy);
+    display: -webkit-box;
+    -webkit-line-clamp: 8;
+    line-clamp: 8;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.card-title{
+    margin: 10px 16px 4px;
+    font-size: 1rem;
+    line-height: 1.35;
+    color: var(--white);
+}
+
+.card-meta{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin: 0 16px 14px;
+    font-size: .82rem;
+    color: color-mix(in srgb, var(--white) 80%, var(--navy));
+}
+
+.likes{
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.pagination{
+    margin: 28px 0 0;
+}
+
+.pagination ul{
+    display: flex;
+    gap: 6px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.pagination a{
+    display: block;
+    padding: 6px 12px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    text-decoration: none;
+    color: var(--navy);
+    background: var(--white);
+}
+
+.pagination a:hover{
+    background: var(--mint-soft);
+    border-color: var(--navy);
+}
+
+.pagination .active a{
+    background: var(--navy);
+    border-color: var(--navy);
+    color: var(--white);
+}
+
+.pagination .gap{
+    padding: 6px 4px;
+    color: var(--muted);
+}
+
+.sub-chips{
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}

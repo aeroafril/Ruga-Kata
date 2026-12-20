@@ -1,0 +1,11 @@
+.env
+storage/*
+storage/.gitkeep
+storage/.htaccess
+public/uploads/*
+public/uploads/.htaccess
+scripts/migrate.php
+scripts/seed_contoh.php
+scripts/seed.php
+uploads/
+.htaccess

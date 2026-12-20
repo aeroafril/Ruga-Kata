@@ -1,0 +1,125 @@
+.form-card{
+    max-width: 420px;
+}
+
+.form-card.form-wide{
+    max-width: 640px;
+}
+
+.form-row{
+    margin: 0 0 18px;
+    padding: 0;
+    border: 0;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-label{
+    font-weight: 600;
+    padding: 0;
+}
+
+.form-control, .form-select{
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid color-mix(in srgb, var(--navy) 40%, var(--white));
+    border-radius: 8px;
+    font: inherit;
+    background: var(--white);
+    color: var(--black);
+}
+
+textarea.form-control{
+    resize: vertical;
+    line-height: 1.5;
+}
+
+.form-hint{
+    font-size: .85rem;
+    color: var(--muted);
+}
+
+.err-msg{
+    font-size: .875rem;
+    color: var(--danger-dark);
+}
+
+.form-foot{
+    margin-top: 18px;
+    color: var(--muted);
+}
+
+
+.radio-group, .check-group{
+    display: flex;
+    gap: 8px 18px;
+    flex-wrap: wrap;
+}
+
+.radio-option, .check-option{
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.dob-group{
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.dob-group .form-select{
+    width: auto;
+    flex: 1 1 110px;
+}[hidden]{
+    display: none !important;
+}
+
+
+.btn-danger{
+    background: var(--danger);
+    border-color: var(--danger);
+    color: var(--white);
+}
+
+.btn-danger:hover{
+    background: var(--danger-dark);
+    border-color: var(--danger-dark);
+    color: var(--white);
+}
+
+.danger-link{
+    color: var(--danger-dark);
+}
+
+
+.captcha-card{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.captcha-preview{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.captcha-preview img{
+    border: 1px solid var(--line);
+    background: var(--soft);
+}
+
+.form-control:focus-visible, .form-select:focus-visible{
+    border-color: var(--navy);
+    box-shadow: 0 0 0 3px var(--mint);
+    outline: none;
+}
+
+.radio-option input, .check-option input{
+    accent-color: var(--navy);
+}
